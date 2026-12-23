@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: aeb75e6334f23bf429a697fe259c0efb, type: 3}
+  m_Name: Box_Rare
+  m_EditorClassIdentifier: RitualSummoning.Containers::RitualSummoning.Containers.RarityBoxSO
+  tierIndex: 1
+  rarityTier: 1
+  boxName: Rare Box
+  tierColor: {r: 0.24, g: 0.58, b: 1, a: 1}
+  catchChance: 0.55
+  qualityInfluence: 0.1
+  isGuaranteedCeiling: 0
+  cards:
+  - {fileID: 11400000, guid: ae7cf236ca572d34884bc2b040181216, type: 2}
+  - {fileID: 11400000, guid: 8231473514fca4d44889200a60759680, type: 2}

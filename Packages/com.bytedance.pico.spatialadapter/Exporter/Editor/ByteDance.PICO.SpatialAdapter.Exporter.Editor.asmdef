@@ -1,0 +1,41 @@
+{
+    "name": "ByteDance.PICO.SpatialAdapter.Exporter.Editor",
+    "rootNamespace": "",
+    "references": [
+        "PlattarCompile",
+        "Compiler",
+        "Unity.Formats.USD.Runtime",
+        "USD.NET",
+        "ByteDance.PICO.SpatialAdapter.Exporter",
+        "ByteDance.PICO.SpatialAdapter.Runtime",
+        "ByteDance.PICO.SpatialAdapter.Editor",
+        "Unity.XR.Quantum.Editor.ShaderGraph",
+        "Unity.ShaderGraph.Editor",
+        "Unity.TextMeshPro"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [
+        "PICO_SPATIAL_ADAPTER_HAS_USD",
+        "PICO_SPATIAL_ADAPTER_HAS_UNITYGLTF"
+    ],
+    "versionDefines": [
+        {
+            "name": "com.unity.formats.usd",
+            "expression": "3.0.0-exp.4",
+            "define": "PICO_SPATIAL_ADAPTER_HAS_USD"
+        },
+        {
+            "name": "com.plattar.unitygltf",
+            "expression": "1.142.0",
+            "define": "PICO_SPATIAL_ADAPTER_HAS_UNITYGLTF"
+        }
+    ],
+    "noEngineReferences": false
+}

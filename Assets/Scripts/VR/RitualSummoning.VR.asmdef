@@ -1,0 +1,31 @@
+{
+  "name": "RitualSummoning.VR",
+  "rootNamespace": "RitualSummoning.VR",
+  "references": [
+    "RitualSummoning.Core",
+    "RitualSummoning.Containers",
+    "RitualSummoning.Ritual",
+    "Unity.InputSystem",
+    "Unity.TextMeshPro",
+    "UnityEngine.UI",
+    "Unity.XR.Interaction.Toolkit",
+    "Unity.XR.Hands",
+    "ByteDance.PICO.XR",
+    "Unity.RenderPipelines.Universal.Runtime"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [
+    {
+      "name": "com.unity.xr.hands",
+      "expression": "1.1.0",
+      "define": "XR_HANDS"
+    }
+  ],
+  "noEngineReferences": false
+}

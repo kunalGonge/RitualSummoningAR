@@ -1,0 +1,21 @@
+{
+  "name": "RitualSummoning.Network",
+  "rootNamespace": "RitualSummoning.Network",
+  "references": [
+    "RitualSummoning.Core",
+    "RitualSummoning.Containers",
+    "RitualSummoning.Ritual",
+    "RitualSummoning.VR",
+    "RitualSummoning.VFX",
+    "Unity.Netcode.Runtime"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

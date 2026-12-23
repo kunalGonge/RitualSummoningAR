@@ -1,0 +1,71 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: add9c1dc1a4adf64b898cf91fe87209b, type: 3}
+  m_Name: Template_CircleOfCalling
+  m_EditorClassIdentifier: RitualSummoning.Containers::RitualSummoning.Containers.RitualTemplateSO
+  templateId: tutorial_circle
+  displayName: Circle of Calling
+  targetTierHint: 0
+  presetShape: 1
+  tutorialGuidance: Point right brush at floor, hold Trigger, draw a closed CIRCLE, then press A / Grip to summon.
+  previewSprite: {fileID: 0}
+  strokePreviewColor: {r: 0.35, g: 0.9, b: 1, a: 1}
+  passThreshold: 0.5
+  normalizedPoints:
+  - {x: 0.82, y: 0}
+  - {x: 0.81045794, y: 0.109065846}
+  - {x: 0.78786445, y: 0.21583036}
+  - {x: 0.7525543, y: 0.31904393}
+  - {x: 0.7049078, y: 0.41747358}
+  - {x: 0.64211124, y: 0.5071563}
+  - {x: 0.56794417, y: 0.5872981}
+  - {x: 0.48473564, y: 0.6578104}
+  - {x: 0.39346248, y: 0.7178524}
+  - {x: 0.2942377, y: 0.76412165}
+  - {x: 0.18939231, y: 0.7949485}
+  - {x: 0.08179926, y: 0.8128435}
+  - {x: -0.027266469, y: 0.8176145}
+  - {x: -0.13633233, y: 0.80807245}
+  - {x: -0.24226834, y: 0.78078043}
+  - {x: -0.34385023, y: 0.740987}
+  - {x: -0.43989435, y: 0.6892086}
+  - {x: -0.52923626, y: 0.626006}
+  - {x: -0.6066521, y: 0.5485902}
+  - {x: -0.6735095, y: 0.46231502}
+  - {x: -0.7294197, y: 0.36865634}
+  - {x: -0.7736964, y: 0.26870626}
+  - {x: -0.8020326, y: 0.16295417}
+  - {x: -0.815229, y: 0.054532796}
+  - {x: -0.815229, y: -0.054532938}
+  - {x: -0.80203253, y: -0.1629543}
+  - {x: -0.77369636, y: -0.26870638}
+  - {x: -0.7294196, y: -0.36865643}
+  - {x: -0.6735095, y: -0.462315}
+  - {x: -0.6066519, y: -0.5485904}
+  - {x: -0.5292362, y: -0.6260061}
+  - {x: -0.43989426, y: -0.6892087}
+  - {x: -0.34384996, y: -0.7409871}
+  - {x: -0.24226822, y: -0.7807805}
+  - {x: -0.13633229, y: -0.8080725}
+  - {x: -0.02726656, y: -0.8176145}
+  - {x: 0.08179945, y: -0.81284344}
+  - {x: 0.18939233, y: -0.79494846}
+  - {x: 0.2942376, y: -0.7641217}
+  - {x: 0.39346257, y: -0.71785235}
+  - {x: 0.4847358, y: -0.6578103}
+  - {x: 0.56794435, y: -0.587298}
+  - {x: 0.6421113, y: -0.50715625}
+  - {x: 0.7049078, y: -0.41747352}
+  - {x: 0.7525545, y: -0.31904352}
+  - {x: 0.78786457, y: -0.21583001}
+  - {x: 0.810458, y: -0.10906562}
+  - {x: 0.82, y: 0}

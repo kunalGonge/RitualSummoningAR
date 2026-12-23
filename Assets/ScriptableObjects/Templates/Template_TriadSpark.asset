@@ -1,0 +1,59 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: add9c1dc1a4adf64b898cf91fe87209b, type: 3}
+  m_Name: Template_TriadSpark
+  m_EditorClassIdentifier: RitualSummoning.Containers::RitualSummoning.Containers.RitualTemplateSO
+  templateId: tutorial_triangle
+  displayName: Triad Spark
+  targetTierHint: 1
+  presetShape: 2
+  tutorialGuidance: 'Second Rite: Draw a TRIANGLE on the floor and press A / Grip to unlock Free-Discovery.'
+  previewSprite: {fileID: 0}
+  strokePreviewColor: {r: 0.5, g: 0.85, b: 1, a: 1}
+  passThreshold: 0.48
+  normalizedPoints:
+  - {x: -0.00000003584334, y: 0.82}
+  - {x: -0.06086924, y: 0.7145714}
+  - {x: -0.12173844, y: 0.60914284}
+  - {x: -0.18260765, y: 0.5037142}
+  - {x: -0.24347684, y: 0.39828566}
+  - {x: -0.30434605, y: 0.29285708}
+  - {x: -0.36521527, y: 0.18742846}
+  - {x: -0.42608446, y: 0.08199988}
+  - {x: -0.48695365, y: -0.023428697}
+  - {x: -0.54782283, y: -0.12885727}
+  - {x: -0.60869205, y: -0.23428585}
+  - {x: -0.66956127, y: -0.33971444}
+  - {x: -0.66956115, y: -0.41000015}
+  - {x: -0.54782283, y: -0.41000012}
+  - {x: -0.4260843, y: -0.4100001}
+  - {x: -0.30434597, y: -0.41000006}
+  - {x: -0.18260747, y: -0.41000003}
+  - {x: -0.06086913, y: -0.41}
+  - {x: 0.06086937, y: -0.40999994}
+  - {x: 0.18260771, y: -0.4099999}
+  - {x: 0.3043462, y: -0.40999988}
+  - {x: 0.42608455, y: -0.40999985}
+  - {x: 0.5478231, y: -0.40999982}
+  - {x: 0.6695614, y: -0.4099998}
+  - {x: 0.6695614, y: -0.33971393}
+  - {x: 0.6086923, y: -0.23428562}
+  - {x: 0.547823, y: -0.128857}
+  - {x: 0.48695374, y: -0.023428379}
+  - {x: 0.4260845, y: 0.08200024}
+  - {x: 0.3652154, y: 0.18742856}
+  - {x: 0.3043461, y: 0.2928572}
+  - {x: 0.24347685, y: 0.3982858}
+  - {x: 0.18260759, y: 0.50371444}
+  - {x: 0.12173849, y: 0.6091428}
+  - {x: 0.060869228, y: 0.71457136}
+  - {x: -0.00000003584334, y: 0.82}

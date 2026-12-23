@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: aeb75e6334f23bf429a697fe259c0efb, type: 3}
+  m_Name: Box_Legendary
+  m_EditorClassIdentifier: RitualSummoning.Containers::RitualSummoning.Containers.RarityBoxSO
+  tierIndex: 3
+  rarityTier: 3
+  boxName: Legendary Box
+  tierColor: {r: 1, g: 0.82, b: 0.25, a: 1}
+  catchChance: 1
+  qualityInfluence: 0
+  isGuaranteedCeiling: 1
+  cards:
+  - {fileID: 11400000, guid: b461c69a71f5ee54e813c7abf18f9e26, type: 2}
+  - {fileID: 11400000, guid: 12486169a3690c240879cd529e18e7a7, type: 2}

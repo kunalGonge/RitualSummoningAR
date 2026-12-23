@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d39720aa6cb798044ad68bfd36befc50, type: 3}
+  m_Name: Card_AetherSovereign
+  m_EditorClassIdentifier: RitualSummoning.Containers::RitualSummoning.Containers.SummonCardSO
+  cardId: legendary_aether_sovereign
+  cardName: Aether Sovereign
+  rarityTier: 3
+  selectionWeight: 1
+  artwork: {fileID: 0}
+  auraColor: {r: 1, g: 0.82, b: 0.25, a: 1}
+  cardPrefab: {fileID: 6897472894641510300, guid: 2ee2a95776b5bf64f922dd29f8721325, type: 3}
+  loreSummary: Prime architect of the ritual circle itself.
+  revealStinger: {fileID: 0}

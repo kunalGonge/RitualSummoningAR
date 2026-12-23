@@ -1,0 +1,20 @@
+{
+  "name": "com.bytedance.pico.spatialadapter",
+  "displayName": "PICO SpatialAdapter",
+  "version": "6.3.0",
+  "unity": "2022.3",
+  "description": "Pico Spatial Adapter Runtime Library",
+  "author": {
+    "name": "PICO"
+  },
+  "keywords": [],
+  "samples": [],
+  "dependencies": {
+    "com.unity.inputsystem": "1.7.0",
+    "com.unity.shadergraph": "14.0.0",
+    "com.unity.xr.core-utils": "2.5.1",
+    "com.unity.collections": "1.4.0",
+    "com.unity.burst": "1.8.12"
+  },
+  "_fingerprint": "ebad4aa80162865a20116fac8357a957cf637d86"
+}
